@@ -61,7 +61,6 @@ We design and build AI products, web apps and mobile apps for businesses worldwi
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | [CPAi](https://www.hydrabytes.tech/portfolio/cpai-bank-statement-analysis) | Reads PDF bank statements from 12 Malaysian bank formats and checks loan eligibility | Next.js, TypeScript, Python |
-| [AI Voice Chat Agent](https://www.hydrabytes.tech/portfolio/ai-voice-chat-agent) | Real-time voice conversations with more than 100 AI characters | FastAPI, WebRTC, OpenAI |
 | [Traffic Detection](https://www.hydrabytes.tech/portfolio/traffic-detection-yolo) | Counts vehicles and monitors congestion from camera video | Python, YOLO, OpenCV, Next.js |
 | [Propex](https://www.hydrabytes.tech/portfolio/propex-real-estate-platform) | Property listings with an admin dashboard and optional price prediction | React, Node.js, PostgreSQL, Flask |
 | [WordPress and Elementor websites](https://www.hydrabytes.tech/portfolio/wordpress-elementor-websites) | Business websites that clients can update without a developer | WordPress, Elementor Pro, Figma |
@@ -74,7 +73,8 @@ Prototypes where we test ideas. These are not client projects.
 
 | Prototype | What it tests | Code |
 | :--- | :--- | :--- |
-| [Two Dots, One Person](https://www.hydrabytes.tech/portfolio/two-dots-one-person) | Finding where a moved camera is now pointing, just from people walking | [GitHub](https://github.com/faizan-02/two-dots-one-person) |
+| [Two Dots, One Person](https://www.hydrabytes.tech/portfolio/two-dots-one-person) | Finding where a moved camera is now pointing, just from people walking | [GitHub](https://github.com/TheHydraBytes/two-dots-one-person) |
+| [The Missing Minutes](https://github.com/TheHydraBytes/missing-minutes) | Recognising the same person across cameras on a normal processor, and whether the walking times can be trusted | [GitHub](https://github.com/TheHydraBytes/missing-minutes) |
 | [Lung Cancer Image Classifier](https://www.hydrabytes.tech/portfolio/lung-cancer-image-classifier) | Sorting tissue images into three classes, and [why we question its 98.5% score](https://www.hydrabytes.tech/blog/lung-cancer-image-classifier-tensorflow-flask). Not for diagnosis | [GitHub](https://github.com/faizan-02/Lung-Cancer-Classification) |
 | [People Flow and Queue Tracking](https://www.hydrabytes.tech/portfolio/people-flow-queue-tracking) | Live queue counts on a laptop, with heads blurred and no face recognition | Private |
 
